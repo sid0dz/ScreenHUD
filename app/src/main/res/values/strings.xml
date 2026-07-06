@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ScreenHUD</string>
+    <string name="start_bubble">Start Bubble</string>
+    <string name="permission_needed">Overlay permission needed to show the bubble</string>
+    <string name="hud_notification_title">ScreenHUD is active</string>
+    <string name="hud_notification_text">Tap Stop to end the mirrored HUD</string>
+    <string name="action_stop">Stop HUD</string>
+</resources>
